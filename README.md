@@ -1,9 +1,5 @@
 # mof_masms
 
-This repository contains the data, scripts, and optimized structures accompanying the manuscript:
-
-**Capturing the Activity Trends in Metal-Organic Framework Catalysis Using Mininal Active Site Models**
-
 ## Repository structure
 
 ```text
