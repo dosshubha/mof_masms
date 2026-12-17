@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 
 ltof = -10
 htof = 10
-t = 473.15  # temperature
+t = 463.15  # temperature
 dGr = -151.1  # the reaction energy
 x1 = np.linspace(-60, -10.0, 100)  # the limits of the descriptors on the x-axis
 x2 = np.linspace(-95, -40.0, 100)  # the limits of the descriptors on the y-axis
